@@ -1,0 +1,163 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>作品详情 - CAILUYING</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/work-detail.css">
+</head>
+<body>
+
+  <canvas class="dot-canvas" id="dotCanvas" aria-hidden="true"></canvas>
+
+  <!-- 导航栏 -->
+  <header class="header" id="header">
+    <div class="nav-inner">
+      <a href="index.html" class="logo"><span>CAILUYING</span></a>
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="index.html#home" class="nav-link">首页</a></li>
+        <li class="nav-has-sub">
+          <a href="index.html#skincare" class="nav-link nav-sub-toggle">护肤产品设计</a>
+          <div class="nav-sub">
+            <a href="work-detail.html?c=skincare&i=1">鸢海漾澜香水</a>
+            <a href="work-detail.html?c=skincare&i=2">鸢露沁润面霜</a>
+            <a href="work-detail.html?c=skincare&i=3">清鸢润净洁面乳</a>
+            <a href="work-detail.html?c=skincare&i=4">蓝鸢水漾保湿水</a>
+          </div>
+        </li>
+        <li class="nav-has-sub">
+          <a href="index.html#threec" class="nav-link nav-sub-toggle">3C产品设计</a>
+          <div class="nav-sub">
+            <a href="work-detail.html?c=threec&i=1">充电宝外观设计</a>
+            <a href="work-detail.html?c=threec&i=2">MP3外观设计</a>
+            <a href="work-detail.html?c=threec&i=3">蓝牙音响外观设计</a>
+            <a href="work-detail.html?c=threec&i=4">投影仪外观设计</a>
+          </div>
+        </li>
+      </ul>
+      <button class="menu-toggle" id="menuToggle" aria-label="菜单">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===== Hero ===== -->
+    <section class="wd-hero" id="workHero">
+      <div class="hero-overlay"></div>
+      <div class="wd-hero-content">
+        <a href="#" class="wd-back" id="prevWorkTop">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+          <span id="prevLabelTop">上一个作品</span>
+        </a>
+        <div class="wd-hero-body">
+          <div class="wd-hero-left">
+            <p class="wd-hero-cat" id="workCat">护肤产品设计</p>
+            <h1 class="wd-hero-title" id="workTitle">焕颜修护面霜</h1>
+            <p class="wd-hero-desc" id="workSubtitle">极简瓶身设计，哑光质感与渐变色彩传递温和修护理念</p>
+          </div>
+          <div class="wd-hero-visual">
+            <div class="wd-hero-img" id="heroImg">封面展示</div>
+          </div>
+        </div>
+      </div>
+      <div class="wd-scroll-hint">
+        <span class="scroll-line"></span>
+      </div>
+    </section>
+
+    <!-- ===== 项目概述 ===== -->
+    <section class="wd-section" id="overview">
+      <div class="container">
+        <div class="wd-overview-grid">
+          <div class="wd-overview-text">
+            <span class="wd-label">项目概述</span>
+            <h2 class="wd-h2">从概念到落地的完整设计之旅</h2>
+            <div class="wd-prose" id="detailText"></div>
+          </div>
+          <div class="wd-overview-meta">
+            <div class="wd-meta-card">
+              <h4>设计工具</h4>
+              <div class="wd-tags" id="metaTags"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 全幅展示 ===== -->
+    <section class="wd-showcase">
+      <div class="wd-showcase-item">
+        <div class="wd-showcase-img" id="showcaseImg">主视觉展示</div>
+        <div class="wd-showcase-caption" id="showcaseCaption">宣传图片</div>
+      </div>
+    </section>
+
+    <!-- ===== 图片展示 ===== -->
+    <section class="wd-section" id="gallery">
+      <div class="container">
+        <div class="wd-section-head">
+          <span class="wd-label">视觉展示</span>
+          <h2 class="wd-h2">多维度呈现设计成果</h2>
+        </div>
+        <div class="wd-gallery" id="galleryGrid">
+          <div class="wd-gallery-item">
+            <div class="wd-gallery-img" id="galleryImg1">正面视图</div>
+            <span class="wd-gallery-tag" id="galleryTag1">正面视图</span>
+          </div>
+          <div class="wd-gallery-item">
+            <div class="wd-gallery-img" id="galleryImg2">侧面细节</div>
+            <span class="wd-gallery-tag" id="galleryTag2">侧面细节</span>
+          </div>
+          <div class="wd-gallery-item">
+            <div class="wd-gallery-img" id="galleryImg3">场景展示</div>
+            <span class="wd-gallery-tag" id="galleryTag3">场景展示</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 底部导航 ===== -->
+    <section class="wd-section wd-nav-section">
+      <div class="container">
+        <div class="wd-nav-grid">
+          <a href="#" class="wd-nav-card wd-nav-prev" id="prevWork">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+            <div>
+              <span class="wd-nav-label">上一个作品</span>
+              <span class="wd-nav-title" id="prevTitle">加载中...</span>
+            </div>
+          </a>
+          <a href="#" class="wd-nav-card wd-nav-next" id="nextWork">
+            <div>
+              <span class="wd-nav-label">下一个作品</span>
+              <span class="wd-nav-title" id="nextTitle">玻尿酸精华液</span>
+            </div>
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 页脚 -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <p>&copy; 2026 CAILUYING. All Rights Reserved.</p>
+        <p class="footer-beian">用心创造 · 用设计传递价值</p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-top" id="backTop" aria-label="回到顶部">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 15l-6-6-6 6"/></svg>
+  </button>
+
+  <script src="js/common.js"></script>
+  <script src="js/grainient.js"></script>
+  <script src="data/works.js"></script>
+  <script src="js/work-detail.js"></script>
+</body>
+</html>
